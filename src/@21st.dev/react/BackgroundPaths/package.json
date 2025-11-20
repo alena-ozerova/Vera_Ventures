@@ -1,0 +1,11 @@
+{
+  "name": "@21st.dev/react/BackgroundPaths",
+  "version": "1.0.0",
+  "description": "21st.dev BackgroundPaths component for Vera Ventures",
+  "main": "index.tsx",
+  "types": "index.tsx",
+  "peerDependencies": {
+    "react": "^18",
+    "react-dom": "^18"
+  }
+}

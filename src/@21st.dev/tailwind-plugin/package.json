@@ -1,0 +1,10 @@
+{
+  "name": "@21st.dev/tailwind-plugin",
+  "version": "1.0.0",
+  "description": "21st.dev Tailwind CSS plugin for Vera Ventures",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "peerDependencies": {
+    "tailwindcss": "^3.0.0"
+  }
+}

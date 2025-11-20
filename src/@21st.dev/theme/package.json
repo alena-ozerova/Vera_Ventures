@@ -1,0 +1,7 @@
+{
+  "name": "@21st.dev/theme",
+  "version": "1.0.0",
+  "description": "21st.dev theme tokens for Vera Ventures",
+  "main": "index.ts",
+  "types": "index.ts"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "@21st.dev",
+  "version": "1.0.0",
+  "description": "21st.dev component library for Vera Ventures",
+  "main": "index.js",
+  "types": "index.d.ts"
+}

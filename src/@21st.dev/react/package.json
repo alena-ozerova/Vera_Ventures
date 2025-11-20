@@ -1,0 +1,14 @@
+{
+  "name": "@21st.dev/react",
+  "version": "1.0.0",
+  "description": "21st.dev React components for Vera Ventures",
+  "main": "index.ts",
+  "types": "index.ts",
+  "dependencies": {
+    "class-variance-authority": "^0.7.0"
+  },
+  "peerDependencies": {
+    "react": "^18",
+    "react-dom": "^18"
+  }
+}
