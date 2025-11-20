@@ -224,3 +224,4 @@ These keys are safe to expose in the browser as they have limited permissions.
 ## Support
 
 For questions or support regarding this project, please reach out to the development team or create an issue in the repository.# Vera_Ventures
+# Vera_Ventures
